@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A ELITE DAS CAMISOLAS</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+} 
+
+/* HEADER */
+header {
+    background: #003366;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.btn-whatsapp {
+    background: #FF8C00;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.btn-primary {
+    background: #FF8C00;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* SECTIONS */
+section {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* DIFERENCIAIS */
+.diferenciais {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* GALERIA */
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.galeria img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #003366;
+    color: white;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+/* RESPONSIVO */
+@media(min-width:768px){
+    .cards {
+        grid-template-columns: repeat(3,1fr);
+    }
+    .diferenciais {
+        grid-template-columns: repeat(3,1fr);
+    }
+    .galeria {
+        grid-template-columns: repeat(4,1fr);
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Elite Camisolas</h1>
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Coleções</a>
+        <a href="#">Destaques</a>
+        <a href="#">Contato</a>
+    </nav>
+    <a href="#" class="btn-whatsapp">WhatsApp</a>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>As Melhores Camisolas de Futebol</h2>
+        <p>Modelos Retrô e Atuais com Qualidade Premium</p>
+        <a href="#" class="btn-primary">Comprar Agora</a>
+    </div>
+</section>
+
+<section>
+    <h2>Nossas Coleções</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Camisolas Retrô</h3>
+            <p>Reviva momentos históricos com modelos clássicos de clubes e seleções.</p>
+        </div>
+        <div class="card">
+            <h3>Coleção Atual</h3>
+            <p>As últimas camisolas oficiais das principais equipas do mundo.</p>
+        </div>
+        <div class="card">
+            <h3>Edições Especiais</h3>
+            <p>Modelos exclusivos e limitados para verdadeiros colecionadores.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Porquê Escolher-nos?</h2>
+    <div class="diferenciais">
+        <div class="card">
+            <h3>Entrega Rápida</h3>
+            <p>Envios para todo o país com rapidez e segurança.</p>
+        </div>
+        <div class="card">
+            <h3>Qualidade Premium</h3>
+            <p>Materiais de alta qualidade e acabamentos perfeitos.</p>
+        </div>
+        <div class="card">
+            <h3>Garantia Total</h3>
+            <p>Satisfação garantida ou devolvemos o seu dinheiro.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Galeria</h2>
+    <div class="galeria">
+        <img src="https://images.unsplash.com/photo-1522778526097-ce0a22ceb253">
+        <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6">
+        <img src="https://images.unsplash.com/photo-1508098682722-e99c643e7f0b">
+        <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a">
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Elite Camisolas - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
